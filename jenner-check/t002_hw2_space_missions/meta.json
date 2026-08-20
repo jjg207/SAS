@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw2_space_missions",
+  "source_file": "HW2-JavierGarcia.sas",
+  "source_blob_sha": "137f39a24b74eb4b9dec7cdd0ddaa47aa82b3503",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "PROC CONTENTS + PROC FORMAT (character and numeric range formats) + PROC PRINT with WHERE/LABEL/FORMAT and an ODS LISTING destination. Original read home.space from a pre-loaded SAS Studio library; substituted with an inline mock space-missions dataset carrying the same 6 columns. The VALUE statement's formatted-text labels are quoted string literals (SAS 9.4 requires quoting -- the original's unquoted A=Active/C=Completed/P=Planned is invalid PROC FORMAT syntax)."
+}

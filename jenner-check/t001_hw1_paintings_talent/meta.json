@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_paintings_talent",
+  "source_file": "HW1-JavierGarcia.sas",
+  "source_blob_sha": "74d4cc803e6c3e62c8d01c28673516fc61a579b4",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "PROC PRINT report (talent) with a label/where clause, plus a DATA step + PROC PRINT with SUM statement on an inline-datalines dataset (paintings). Original read data1.talent from a SAS Studio server path; substituted with an inline mock talent dataset matching the same 5 columns. The paintings DATA step and its report are unmodified from the original -- it was already self-contained with inline DATALINES."
+}

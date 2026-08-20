@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-20T13:35:00Z",
+  "_captured_run_id": "r_ca7b1604dad244868589f2c3ee6b4517",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote talent (7 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 5 variables",
+    "NOTE: Wrote hw.paintings (6 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_hw6_airbnb_stats",
+  "source_file": "HW6-JavierGarcia.sas",
+  "source_blob_sha": "0e6d5f4b5f51504d0a4f8b4adb76486f1eb468ed",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "PROC MEANS (overall and BY-group), PROC CONTENTS, PROC FREQ (one-way and two-way, with a custom numeric-range format), PROC TABULATE (class/var, multi-dimension, totals), and PROC REPORT (grouped, with BREAK/RBREAK summary lines and DOLLAR-formatted output). Original read hw.airbnb from a pre-loaded SAS Studio library; substituted with a small inline mock Airbnb-style dataset carrying the same 7 columns (city, price, n_reviews, host_listings, reviews_month, room_type, min_nights), including a couple of negative values to exercise the Exercise-3a cleanup DATA step. All PROC logic below the DATA step is unmodified from the original."
+}

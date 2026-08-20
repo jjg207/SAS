@@ -1,0 +1,154 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: hoenn
+Observations:  3
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  hitpoints   Num      8          
+  2  Legendary   Num      8          
+  3  Name       Char     21          
+  4  SpAttack    Num      8          
+  5  SpDefense   Num      8          
+  6  Speed       Num      8          
+  7  Type1      Char      8          
+  8  Type2      Char      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: johto
+Observations:  3
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  HP           Num      8          
+  2  Legendary    Num      8          
+  3  Name        Char     21          
+  4  Speed        Num      8          
+  5  sp_attack    Num      8          
+  6  sp_defense   Num      8          
+  7  t1          Char      8          
+  8  t2          Char      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: kanto
+Observations:  3
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  HP          Num      8          
+  2  Legendary   Num      8          
+  3  Name       Char     21          
+  4  SpAttack    Num      8          
+  5  SpDefense   Num      8          
+  6  Speed       Num      8          
+  7  Type1      Char      8          
+  8  Type2      Char      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: sinnoh
+Observations:  3
+Variables:     8
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  HP           Num      8          
+  2  Legendary    Num      8          
+  3  Name        Char     21          
+  4  Speed        Num      8          
+  5  sp_attack    Num      8          
+  6  sp_defense   Num      8          
+  7  Type1       Char      8          
+  8  Type2       Char      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs        Name  Region   HP     Type1   Type2  SpAttack  SpDefense  Speed  Legendary  sp_attack  sp_defense
+    1  Torchic     Hoenn    45  Fire      NA            70         50     45          0          .           .
+    2  Mudkip      Hoenn    50  Water     NA            50         50     40          0          .           .
+    3  Kyogre      Hoenn   100  Water     NA           150         90     90          1          .           .
+    4  Cyndaquil   Johto    39  Fire      NA             .          .     65          0         60          50
+    5  Totodile    Johto    50  Water     NA             .          .     79          0         35          35
+    6  Lugia       Johto   106  Psychic   Flying         .          .    110          1         90         154
+    7  Pikachu     Kanto    35  Electric  NA            50         50     90          0          .           .
+    8  Charmander  Kanto    39  Fire      NA            60         50     65          0          .           .
+    9  Mewtwo      Kanto   106  Psychic   NA           154         90    130          1          .           .
+   10  Turtwig     Sinnoh   55  Grass     NA            45         55     42          0          .           .
+   11  Piplup      Sinnoh   53  Water     NA            61         56     40          0          .           .
+   12  Dialga      Sinnoh  100  Steel     Dragon       120        100     90          1          .           .
+Total Observations =  = 12
+
+  Obs        Name  Region   HP     Type1   Type2  SpAttack  SpDefense  Speed  Legendary  sp_attack  sp_defense
+    1  Pikachu     Kanto    35  Electric  NA            50         50     90          0          .           .
+    2  Charmander  Kanto    39  Fire      NA            60         50     65          0          .           .
+    3  Mewtwo      Kanto   106  Psychic   NA           154         90    130          1          .           .
+    4  Cyndaquil   Johto    39  Fire      NA             .          .     65          0         60          50
+    5  Totodile    Johto    50  Water     NA             .          .     79          0         35          35
+    6  Lugia       Johto   106  Psychic   Flying         .          .    110          1         90         154
+    7  Torchic     Hoenn    45  Fire      NA            70         50     45          0          .           .
+    8  Mudkip      Hoenn    50  Water     NA            50         50     40          0          .           .
+    9  Kyogre      Hoenn   100  Water     NA           150         90     90          1          .           .
+   10  Turtwig     Sinnoh   55  Grass     NA            45         55     42          0          .           .
+   11  Piplup      Sinnoh   53  Water     NA            61         56     40          0          .           .
+   12  Dialga      Sinnoh  100  Steel     Dragon       120        100     90          1          .           .
+
+The Jenner System                                                                                        13:42 20AUG2026
+
+
+Pokemon Name  Region    Type 1  Type 2
+Pikachu       Kanto   Electric  NA
+Charmander    Kanto   Fire      NA
+Mewtwo        Kanto   Psychic   NA
+Cyndaquil     Johto   Fire      NA
+Totodile      Johto   Water     NA
+Lugia         Johto   Psychic   Flying
+Torchic       Hoenn   Fire      NA
+Mudkip        Hoenn   Water     NA
+Kyogre        Hoenn   Water     NA
+Turtwig       Sinnoh  Grass     NA
+Piplup        Sinnoh  Water     NA
+Dialga        Sinnoh  Steel     Dragon
+Total Number of Observations =  = 12
+
+The Jenner System                                                                                        13:42 20AUG2026
+
+
+Pokemon Name  Region    Type 1  Type 2  Hit Points  Speed
+Turtwig       Sinnoh  Grass     None            55     42
+Totodile      Johto   Water     None            50     79
+Torchic       Hoenn   Fire      None            45     45
+Piplup        Sinnoh  Water     None            53     40
+Pikachu       Kanto   Electric  None            35     90
+Mudkip        Hoenn   Water     None            50     40
+Cyndaquil     Johto   Fire      None            39     65
+Charmander    Kanto   Fire      None            39     65
+Total number of observations =  = 8
+

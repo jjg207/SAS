@@ -1,0 +1,40 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.temp_space
+Observations:  8
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  cost       Num      8          
+  2  launch     Num      8  DATE9.  
+  3  name      Char     24          
+  4  status    Char      1          
+  5  target    Char     16          
+  6  type      Char     16          
+
+-------------------------------------------------------------------------------
+
+
+  Obs              name     type        target     status     launch                 cost
+    1  Voyager1          Probe    Interstellar  Active     05SEP1977  Less than 1 Billion
+    2  Voyager2          Probe    Interstellar  Active     20AUG1977  Less than 1 Billion
+    3  Cassini           Orbiter  Saturn        Completed  15OCT1997   At least 1 Billion
+    4  NewHorizons       Flyby    Pluto         Completed  19JAN2006  Less than 1 Billion
+    5  Artemis1          Crewed   Moon          Completed  16NOV2022   At least 1 Billion
+    6  Artemis3          Crewed   Moon          Planned    01SEP2026   At least 1 Billion
+    7  EuropaClipper     Orbiter  Europa        Active     14OCT2024   At least 1 Billion
+    8  MarsSampleReturn  Lander   Mars          Planned    01JAN2028   At least 1 Billion
+
+  Obs      Mission Name  Mission Type  Target or Destination  Mission Status  Launch Date       Estimated Cost
+    1  Voyager1          Probe         Interstellar           Active              05SEP77  Less than 1 Billion
+    2  Voyager2          Probe         Interstellar           Active              20AUG77  Less than 1 Billion
+    6  Artemis3          Crewed        Moon                   Planned             01SEP26   At least 1 Billion
+    7  EuropaClipper     Orbiter       Europa                 Active              14OCT24   At least 1 Billion
+    8  MarsSampleReturn  Lander        Mars                   Planned             01JAN28   At least 1 Billion
+Total number of observations =  = 5
+

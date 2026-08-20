@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.temp_space
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote work.temp_space (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=work.temp_space
+
+NOTE: PROC CONTENTS completed: 8 observations, 6 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $statusfmt defined (3 ranges).
+NOTE: FORMAT costfmt defined (2 ranges).
+NOTE: PROC PRINT data=work.temp_space
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: Option LINESIZE changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $statusfmt defined (3 ranges).
+NOTE: FORMAT costfmt defined (2 ranges).
+NOTE: PROC PRINT data=work.temp_space
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

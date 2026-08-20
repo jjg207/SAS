@@ -1,0 +1,17 @@
+
+  Obs  First Name  Last Name     Location  Height (in)  Daily Rate
+    3  Priya       Nair       AUSTIN,TX             68        2450
+    5  Ola         Johansson  OSLO,NO               66        1950
+    6  Grace       Kim        PORTLAND,OR           64        2200
+Number of Observations =  = 3
+
+Title of Painting  Artist First Name  Artist Last Name  Year Completed  Most Recent Price Paid
+SalvatorMundi      Leonardo           daVinci                     1500               450000000
+Interchange        Willem             deKooning                   1955               300000000
+TheCardPlayers     Paul               Cezanne                     1895               250000000
+NafeaFaaIpoipo     Paul               Gauguin                     1892               210000000
+Number17A          Jackson            Pollock                     1948               200000000
+No6                Mark               Rothko                      1951               186000000
+                                                                        ======================  
+                                                                                    1596000000  
+

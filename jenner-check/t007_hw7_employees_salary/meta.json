@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_hw7_employees_salary",
+  "source_file": "HW7-JavierGarcia.sas",
+  "source_blob_sha": "84c1608bc8caea0e733fe7294febdddb1d9bbf92",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "Two running-total techniques (SUM() function vs. the += sum statement), a per-BY-group accumulator using FIRST./LAST., a two-year compounding salary projection with branch-conditional rates, and a single multi-output DATA step that splits one source into three KEEP/DROP-differentiated data sets by MaritalStatus. Original read hw.employees from a pre-loaded SAS Studio library; substituted with a small inline mock employees dataset carrying the same 8 columns. The SAS/GRAPH exercises (PROC GCHART/GPLOT, parts b-e of the original) were dropped -- device-rendered chart/plot output isn't meaningfully capturable in this text-snapshot bundle format -- everything else (parts a, f, g, h, i, j) is unmodified from the original."
+}

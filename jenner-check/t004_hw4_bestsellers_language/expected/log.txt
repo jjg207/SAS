@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.bestsellers
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote work.bestsellers (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.books
+
+
+NOTE: Read 8 rows from bestsellers.
+NOTE: Wrote work.books (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=books
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: DATA work.books
+
+
+NOTE: Read 8 rows from bestsellers.
+NOTE: Wrote work.books (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=books
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: DATA work.books2
+
+
+NOTE: Read 8 rows from books.
+NOTE: Wrote work.books2 (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=books2
+
+NOTE: Read 8 rows from books2.
+NOTE: Wrote temp_books2 (8 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=temp_books2
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

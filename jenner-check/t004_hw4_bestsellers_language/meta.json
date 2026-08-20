@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hw4_bestsellers_language",
+  "source_file": "HW4-JavierGarcia.sas",
+  "source_blob_sha": "1ce5af7ee48e6b327e2ca57fd9ea6839aebc7042",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "Nested IF/DO string classification (INDEX-based language lookup), a LENGTH-statement truncation fix, multi-branch numeric bucketing (SalesLevel, Published era), PROC SORT on 4 keys, and grouped PROC PRINT with BY/PAGEBY/ID. Original built work.bestsellers via PROC IMPORT of an .xlsx file uploaded to SAS Studio (Exercise 1); substituted with an inline mock bestsellers dataset carrying the same 6 columns (Book, Author, Original, Year, SalesM, Genre) the DATA step in Exercise 2 reads. Exercise 2 onward -- the classification logic, the length fix, and the reporting -- is unmodified from the original."
+}

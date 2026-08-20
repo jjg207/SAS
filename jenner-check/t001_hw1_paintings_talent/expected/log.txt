@@ -1,0 +1,26 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HW assigned path=..
+NOTE: DATA talent
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote talent (7 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=talent
+
+NOTE: PROC PRINT completed: 3 observations printed, 5 variables
+NOTE: DATA hw.paintings
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote hw.paintings (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=hw.paintings
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables

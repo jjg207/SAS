@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_hw3_netflix_sort",
+  "source_file": "HW3-JavierGarcia.sas",
+  "source_blob_sha": "2bacaf18e20cf2f1a494e7a3710ae24a65dd3ea8",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "Column input + pointer/informat input, PROC CONTENTS, PROC DATASETS attribute edits, PROC SORT with a multi-key descending BY, and grouped PROC PRINT with PAGEBY/BREAK. Original read netflix.txt (a fixed-width file the author uploaded to SAS Studio) via INFILE; substituted with an inline CARDS block built to the identical column positions (Title 1-34, Genre 36-69, Premiere 71-77 DATE7., Finale 89-97 DATE9., Seasons 107) since the shipped runner uploads only script text, not sibling data files."
+}

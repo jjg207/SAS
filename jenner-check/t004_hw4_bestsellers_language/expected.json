@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-20T13:45:00Z",
+  "_captured_run_id": "r_9185d0c8c9df4454991cdce5879bf19f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.bestsellers (8 rows, 6 columns).",
+    "NOTE: Wrote work.books (8 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 6 variables",
+    "NOTE: Wrote work.books2 (8 rows, 7 columns).",
+    "NOTE: Wrote temp_books2 (8 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
