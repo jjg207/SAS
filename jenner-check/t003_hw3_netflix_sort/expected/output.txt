@@ -1,0 +1,166 @@
+
+  Obs            Title              Genre  Premiere     Finale  Seasons
+    1  Stranger Things  Sci-Fi Horror      15JUL16   01JUL2025        5
+    2  The Crown        Historical Drama   04NOV16   14DEC2023        6
+    3  Money Heist      Heist Crime Drama  02MAY17   03DEC2021        5
+    4  Ozark            Crime Drama        21JUL17   29APR2022        4
+    5  Bridgerton       Period Romance     25DEC20   01JAN2028        4
+    6  Dark             Sci-Fi Mystery     01DEC17   27JUN2020        3
+    7  The Witcher      Fantasy Adventure  20DEC19   01JAN2028        4
+    8  Narcos           Crime Drama        28AUG15   01SEP2017        3
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: netflix
+Observations:  8
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Finale    Char      9          
+  2  Genre     Char     34          
+  3  Premiere  Char      7          
+  4  Seasons    Num      8          
+  5  Title     Char     34          
+
+-------------------------------------------------------------------------------
+
+The Jenner System                                                                                                  13:51 20AUG2026
+                                                      Netflix Content Report                                                     2
+
+  Obs            Title              Genre  Premiere     Finale  Seasons
+    1  Stranger Things  Sci-Fi Horror      15JUL16   01JUL2025        5
+    2  The Crown        Historical Drama   04NOV16   14DEC2023        6
+    3  Money Heist      Heist Crime Drama  02MAY17   03DEC2021        5
+    4  Ozark            Crime Drama        21JUL17   29APR2022        4
+    5  Bridgerton       Period Romance     25DEC20   01JAN2028        4
+    6  Dark             Sci-Fi Mystery     01DEC17   27JUN2020        3
+    7  The Witcher      Fantasy Adventure  20DEC19   01JAN2028        4
+    8  Narcos           Crime Drama        28AUG15   01SEP2017        3
+Total number of observations =  = 8
+
+The Jenner System                                                                                                  13:51 20AUG2026
+                                                      Netflix Content Report                                                     2
+
+
+  Obs            Title              Genre  Premiere  Finale  Seasons
+    1  Stranger Things  Sci-Fi Horror         20650   23923        5
+    2  The Crown        Historical Drama      20762   23358        6
+    3  Money Heist      Heist Crime Drama     20941   22617        5
+    4  Ozark            Crime Drama           21021   22764        4
+    5  Bridgerton       Period Romance        22274   24837        4
+    6  Dark             Sci-Fi Mystery        21154   22093        3
+    7  The Witcher      Fantasy Adventure     21903   24837        4
+    8  Narcos           Crime Drama           20328   21063        3
+
+The Jenner System                                                                                                                      13:51 20AUG2026
+                                                                Netflix Content Report                                                               4
+
+
+  Obs            Title              Genre    Premiere    Finale  Seasons
+    1  Stranger Things  Sci-Fi Horror      07/15/2016  07/01/25        5
+    2  The Crown        Historical Drama   11/04/2016  12/14/23        6
+    3  Money Heist      Heist Crime Drama  05/02/2017  12/03/21        5
+    4  Ozark            Crime Drama        07/21/2017  04/29/22        4
+    5  Bridgerton       Period Romance     12/25/2020  01/01/28        4
+    6  Dark             Sci-Fi Mystery     12/01/2017  06/27/20        3
+    7  The Witcher      Fantasy Adventure  12/20/2019  01/01/28        4
+    8  Narcos           Crime Drama        08/28/2015  09/01/17        3
+
+The Jenner System                                                                                                                      13:51 20AUG2026
+                                                                Netflix Content Report                                                               4
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: netflix2
+Observations:  8
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format     Label
+---  --------  ----  -----  ---------  -----------------
+  1  Finale     Num      8  MMDDYY10.  Date of Finale
+  2  Genre     Char     33             
+  3  Premiere   Num      8  MMDDYY10.  Date of Premiere
+  4  Seasons    Num      8             Number of Seasons
+  5  Title     Char     33             Title of Show
+
+-------------------------------------------------------------------------------
+
+The Jenner System                                                                                                                      13:51 20AUG2026
+                                                                Netflix Content Report                                                               4
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: netflix2
+Observations:  8
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format     Label
+---  --------  ----  -----  ---------  -----------------
+  1  Finale     Num      8  DATE9.     Finale Date
+  2  Genre     Char     33             
+  3  Premiere   Num      8  MMDDYY10.  Date of Premiere
+  4  Seasons    Num      8             Number of Seasons
+  5  Title     Char     33             Show Title
+
+-------------------------------------------------------------------------------
+
+The Jenner System                                                                                                                      13:51 20AUG2026
+                                                                Netflix Content Report                                                               4
+
+
+
+  Obs            Title              Genre    Premiere     Finale  Seasons
+    1  The Crown        Historical Drama   11/04/2016  14DEC2023        6
+    2  Money Heist      Heist Crime Drama  05/02/2017  03DEC2021        5
+    3  Stranger Things  Sci-Fi Horror      07/15/2016  01JUL2025        5
+    4  Ozark            Crime Drama        07/21/2017  29APR2022        4
+    5  The Witcher      Fantasy Adventure  12/20/2019  01JAN2028        4
+    6  Bridgerton       Period Romance     12/25/2020  01JAN2028        4
+    7  Narcos           Crime Drama        08/28/2015  01SEP2017        3
+    8  Dark             Sci-Fi Mystery     12/01/2017  27JUN2020        3
+
+The Jenner System                                                                  13:51 20AUG2026
+                                                                                            Page 6
+                                      Netflix Original Shows                                     6
+                               - Sorted by Seasons, Genre, Title -
+
+Number of Seasons=6
+
+  Obs              Genre       Show Title  Finale Date  
+    1  Historical Drama   The Crown          14DEC2023
+Total number of observations =  = 1
+
+Number of Seasons=5
+
+  Obs              Genre       Show Title  Finale Date  
+    2  Heist Crime Drama  Money Heist        03DEC2021
+    3  Sci-Fi Horror      Stranger Things    01JUL2025
+Total number of observations =  = 2
+
+Number of Seasons=4
+
+  Obs              Genre       Show Title  Finale Date  
+    4  Crime Drama        Ozark              29APR2022
+    5  Fantasy Adventure  The Witcher        01JAN2028
+Total number of observations =  = 2
+
+Number of Seasons=3
+
+  Obs              Genre       Show Title  Finale Date  
+    7  Crime Drama        Narcos             01SEP2017
+    8  Sci-Fi Mystery     Dark               27JUN2020
+Total number of observations =  = 2
+

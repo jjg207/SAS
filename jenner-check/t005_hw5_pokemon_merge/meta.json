@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw5_pokemon_merge",
+  "source_file": "HW5-JavierGarcia.sas",
+  "source_blob_sha": "40131584f624cdbc190ed0cf6f89c3f55f0db180",
+  "source_commit": "f50ee7760991685c80a48d14bc33e55f459ffa83",
+  "notes": "Multi-source SET with per-source RENAME=/IN= dataset options and inferred-region IF/ELSE logic, a sort-merge against a lookup table for custom ordering, and a two-pass sort-merge against a code/label lookup to expand abbreviated type codes. Original read four library datasets (hw.hoenn/johto/kanto/sinnoh) and a hw.types lookup from a pre-loaded SAS Studio session; substituted with small inline mock datasets reproducing the same column-naming inconsistencies across regions. Each dataset option's separately-chained rename=(a=b) rename=(c=d) clauses were consolidated into the single canonical rename=(a=b c=d) form -- both are valid SAS 9.4, but the engine currently only honors the last chained rename= clause when several are given (silently drops earlier ones); consolidating preserves the original's full semantics."
+}

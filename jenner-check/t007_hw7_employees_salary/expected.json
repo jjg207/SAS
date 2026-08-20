@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-20T13:50:00Z",
+  "_captured_run_id": "r_5b9f0bfe9be64c01b5ecff5788a360cc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote hw.employees (8 rows, 8 columns).",
+    "NOTE: Wrote e3 (4 rows, 2 columns).",
+    "NOTE: Wrote salary (16 rows, 10 columns).",
+    "NOTE: Multi-output DATA step splits stream into: single married divorced",
+    "NOTE: Wrote single (4 rows, 8 columns).",
+    "NOTE: Wrote married (3 rows, 8 columns).",
+    "NOTE: Wrote divorced (1 rows, 8 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

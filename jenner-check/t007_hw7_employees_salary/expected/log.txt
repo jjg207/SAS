@@ -1,0 +1,99 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HW assigned path=..
+NOTE: DATA hw_employees
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote hw_employees (8 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA hw.employees
+
+
+NOTE: Read 8 rows from hw_employees.
+NOTE: Wrote hw.employees (8 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=hw.employees
+
+NOTE: PROC CONTENTS completed: 8 observations, 8 variables
+NOTE: DATA employees_valid
+
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote employees_valid (8 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA e1
+
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote e1 (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=e1
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: DATA e2
+
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote e2 (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=e2
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: PROC SORT data=hw.employees
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote branch_sort (8 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA e3
+
+
+NOTE: Read 8 rows from branch_sort.
+NOTE: Wrote e3 (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=e3
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: DATA salary
+
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote salary (16 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=salary
+
+NOTE: PROC PRINT completed: 16 observations printed, 5 variables
+NOTE: DATA single married divorced
+
+NOTE: Multi-output DATA step splits stream into: single married divorced
+
+NOTE: Read 8 rows from hw.employees.
+NOTE: Wrote single (4 rows, 8 columns).
+NOTE: Wrote married (3 rows, 8 columns).
+NOTE: Wrote divorced (1 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=single
+
+NOTE: PROC CONTENTS completed: 4 observations, 5 variables
+NOTE: PROC CONTENTS data=married
+
+NOTE: PROC CONTENTS completed: 3 observations, 8 variables
+NOTE: PROC CONTENTS data=divorced
+
+NOTE: PROC CONTENTS completed: 1 observations, 4 variables

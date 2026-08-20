@@ -1,0 +1,59 @@
+                                                   Best Selling Books
+
+  Obs                                     Book                    Author  Original Language  Year Published       Genre  Approximate Sales in Millions
+    1  The Little Prince                        Antoine de Saint-Exupery  French                       1943  Fiction                               200
+    2  Harry Potter and the Philosophers Stone  J.K. Rowling              Englis                       1997  Fantasy                               120
+    3  Dream of the Red Chamber                 Cao Xueqin                Chines                       1791  Classic                               100
+    4  Don Quixote                              Miguel de Cervantes       Spanis                       1605  Classic                               500
+    5  The Alchemist                            Paulo Coelho              Other                        1988  Fiction                                65
+    6  Pippi Longstocking                       Astrid Lindgren           Other                        1945  Children                               60
+    7  And Then There Were None                 Agatha Christie           Englis                       1939  Mystery                               100
+    8  The Little Mermaid                       Hans Christian Andersen   Other                        1837  Fairy Tale                             20
+
+                                                   Best Selling Books
+
+  Obs                                     Book                    Author  Original Language  Year Published       Genre  Approximate Sales in Millions
+    1  The Little Prince                        Antoine de Saint-Exupery  French                       1943  Fiction                               200
+    2  Harry Potter and the Philosophers Stone  J.K. Rowling              English                      1997  Fantasy                               120
+    3  Dream of the Red Chamber                 Cao Xueqin                Chinese                      1791  Classic                               100
+    4  Don Quixote                              Miguel de Cervantes       Spanish                      1605  Classic                               500
+    5  The Alchemist                            Paulo Coelho              Other                        1988  Fiction                                65
+    6  Pippi Longstocking                       Astrid Lindgren           Other                        1945  Children                               60
+    7  And Then There Were None                 Agatha Christie           English                      1939  Mystery                               100
+    8  The Little Mermaid                       Hans Christian Andersen   Other                        1837  Fairy Tale                             20
+
+                                         Best Selling Books By Period Published
+
+Published=
+
+Published     Sales in Millions  Original Language                                     Book                    Author  
+           More than 50 million  Spanish            Don Quixote                              Miguel de Cervantes
+Total number of observations =  = 1
+
+Published=1700-1799
+
+Published     Sales in Millions  Original Language                                     Book                    Author  
+1700-1799  More than 50 million  Chinese            Dream of the Red Chamber                 Cao Xueqin
+Total number of observations =  = 1
+
+Published=1800-1849
+
+Published     Sales in Millions  Original Language                                     Book                    Author  
+1800-1849  Under 25 million      Other              The Little Mermaid                       Hans Christian Andersen
+Total number of observations =  = 1
+
+Published=1900-1949
+
+Published     Sales in Millions  Original Language                                     Book                    Author  
+1900-1949  More than 50 million  English            And Then There Were None                 Agatha Christie
+1900-1949  More than 50 million  French             The Little Prince                        Antoine de Saint-Exupery
+1900-1949  More than 50 million  Other              Pippi Longstocking                       Astrid Lindgren
+Total number of observations =  = 3
+
+Published=1950-1999
+
+Published     Sales in Millions  Original Language                                     Book                    Author  
+1950-1999  More than 50 million  English            Harry Potter and the Philosophers Stone  J.K. Rowling
+1950-1999  More than 50 million  Other              The Alchemist                            Paulo Coelho
+Total number of observations =  = 2
+
